@@ -10,5 +10,11 @@ I also changed the API Key to mine in Android Manifest file and gradle.propertie
 
 Below are the screenshots of the working application took in my phone:
 First page:
+![](https://github.com/Samhitha1193/ase-icp/blob/master/icp5/documentation/first%20screen.png)
 
 Display location page:
+
+![](https://github.com/Samhitha1193/ase-icp/blob/master/icp5/documentation/second%20image.png)
+
+
+![](https://github.com/Samhitha1193/ase-icp/blob/master/icp5/documentation/location.PNG)
