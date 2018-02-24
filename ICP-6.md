@@ -34,11 +34,10 @@ Login page:
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/icp6/documentation/login2.PNG)
 
 Home page:
-https://github.com/Samhitha1193/ase-icp/blob/master/icp6/documentation/home.PNG
+![](https://github.com/Samhitha1193/ase-icp/blob/master/icp6/documentation/home.PNG)
 
 About page:
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/icp6/documentation/about.PNG)
 
 Contact page:
-https://github.com/Samhitha1193/ase-icp/blob/master/icp6/documentation/contact.PNG
-
+![](https://github.com/Samhitha1193/ase-icp/blob/master/icp6/documentation/contact.PNG)
