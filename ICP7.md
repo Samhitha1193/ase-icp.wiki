@@ -59,3 +59,4 @@ After taking photos, they are saved to app
 
 Photos saved to firebase account
 
+![](https://github.com/Samhitha1193/ase-icp/blob/master/icp7/documentation/WhatsApp%20Image%202018-03-02%20at%206.41.18%20PM.jpeg)
