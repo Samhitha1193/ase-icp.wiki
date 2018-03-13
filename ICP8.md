@@ -16,3 +16,5 @@ Welcome to the wiki page of ICP8!
 * It is also showed in the front end on the browser.
 
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP8/Documentation/image.png)
+
+![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP8/Documentation/output.png)
