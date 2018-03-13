@@ -18,3 +18,7 @@ Welcome to the wiki page of ICP8!
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP8/Documentation/image.png)
 
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP8/Documentation/output.png)
+
+We have also got the output for the given Numbers API.Below is the screenshot:
+
+![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP8/Documentation/image%202.png)
