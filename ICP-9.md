@@ -31,11 +31,11 @@ Name, Mobile Number and City
 Write the code to search in the document using the phone number.
 
 Once the whole code is ready, make sure to install mongodb,assert, bodyparser, cors, express in your directory from the Terminal using the following commands:
-npminstallmongodb
-npminstallassert
-npminstallbody-parser--save
-npminstallcors
-npminstallexpress--save
+* npminstallmongodb
+* npminstallassert
+* npminstallbody-parser--save
+* npminstallcors
+* npminstallexpress--save
 
 Run the icp9mongo.js using "node icp9mongo.js" command
 The terminal output is shown as follows:
