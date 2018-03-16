@@ -34,13 +34,15 @@ Name, Mobile Number and City
 
 Write the code to search in the document using the phone number.
 
+![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP9/documentation/Screen%20Shot%202018-03-16%20at%201.20.07%20PM.png)
+
 
 Once the whole code is ready, make sure to install mongodb,assert, bodyparser, cors, express in your directory from the Terminal using the following commands:
-* npminstallmongodb
-* npminstallassert
-* npminstallbody-parser--save
-* npminstallcors
-* npminstallexpress--save
+* npm install mongodb
+* npm install assert
+* npm install body-parser --save
+* npm install cors
+* npm install express --save
 
 Run the icp9mongo.js using "node icp9mongo.js" command
 The terminal output is shown as follows:
