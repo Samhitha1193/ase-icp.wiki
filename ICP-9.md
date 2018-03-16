@@ -45,7 +45,7 @@ The document is inserted into the collection which looks like this:
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP9/documentation/Screen%20Shot%202018-03-15%20at%203.04.43%20PM.png)
 
 Outputs from the front end:
-https://github.com/Samhitha1193/ase-icp/blob/master/ICP9/documentation/Screen%20Shot%202018-03-15%20at%203.05.21%20PM.png
+![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP9/documentation/Screen%20Shot%202018-03-15%20at%203.05.21%20PM.png)
 
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP9/documentation/Screen%20Shot%202018-03-15%20at%203.05.31%20PM.png)
 
