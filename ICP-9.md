@@ -24,11 +24,16 @@ Create a new Collection.
 
 Create a js file having the code which connects to the Database. Give the URL your database from mLab account.
 Also change the username and password to your DB user and password accordingly.
+![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP9/documentation/Screen%20Shot%202018-03-16%20at%201.22.06%20PM.png)
 
 Code to insert a document into the database with the following fields: User ID, First Name, Last 
 Name, Mobile Number and City
+![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP9/documentation/Screen%20Shot%202018-03-16%20at%201.19.58%20PM.png)
+
+![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP9/documentation/Screen%20Shot%202018-03-16%20at%201.19.37%20PM.png)
 
 Write the code to search in the document using the phone number.
+
 
 Once the whole code is ready, make sure to install mongodb,assert, bodyparser, cors, express in your directory from the Terminal using the following commands:
 * npminstallmongodb
