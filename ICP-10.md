@@ -31,6 +31,7 @@ git push heroku master
 
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%201.23.25%20PM.png)
 
+
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%201.23.55%20PM.png)
 
 The following app is created on Heroku.
@@ -38,15 +39,20 @@ The following app is created on Heroku.
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%206.37.09%20PM.png)
 
 Some of the screenshots while pushing the app to the master:
+
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%201.24.44%20PM.png)
+
 
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%201.24.56%20PM.png)
 
+
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%206.05.53%20PM.png)
+
 
 The app gets successfully deployed on Heroku.
 
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%206.06.05%20PM.png)
+
 
 The web service we used records the audio and converts it into speech.
 The output of our code is as follows:
