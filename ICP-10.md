@@ -24,10 +24,10 @@ Run the code using the command "node server.js"
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-20%20at%208.16.01%20PM.png)
 
 Once the app runs successfully on node, deploy the same app on heroku using the following commands:
-git init
-git add .
-git commit -am "icp10"
-git push heroku master
+* git init
+* git add .
+* git commit -am "icp10"
+* git push heroku master
 
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%201.23.25%20PM.png)
 
