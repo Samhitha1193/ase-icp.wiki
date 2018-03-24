@@ -17,7 +17,19 @@ Download the Heroku CLI. Login to Heroku from the terminal and check for the git
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-20%20at%208.15.39%20PM.png)
 Change the code to use another web service of the project.
 Here we have used the Speech-to-text API which we have used for our project.
+index.html file:
 
+![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%207.04.39%20PM.png)
+
+
+SpeechRecognitionController.js:
+
+![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%207.04.52%20PM.png)
+
+
+![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%207.05.24%20PM.png)
+
+Server.js file:
 Go to the directory where the project is present.
 Run the code using the command "node server.js"
 
