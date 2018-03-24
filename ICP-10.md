@@ -5,7 +5,7 @@
 
 # TECHNICAL PARTNER: SWATI SINGH
 # CLASS ID: 38
-Github link of Technical Partner: 
+Github link of Technical Partner: https://github.com/swati2917/ASE-ICP-S/wiki/ICP-10
 
 ## Objective:
 Make changes to Heroku app:Change the webservice needed for your project and deploy it to cloud.
