@@ -46,9 +46,6 @@ Some of the screenshots while pushing the app to the master:
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%201.24.56%20PM.png)
 
 
-![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%206.05.53%20PM.png)
-
-
 The app gets successfully deployed on Heroku.
 
 ![](https://github.com/Samhitha1193/ase-icp/blob/master/ICP10/documentation/Screen%20Shot%202018-03-23%20at%206.06.05%20PM.png)
